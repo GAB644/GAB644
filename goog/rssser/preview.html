@@ -125,6 +125,280 @@
         vertical-align: middle;
       }
 
+      .toolbar {
+        height: 66px;
+        margin: 0 -4px;
+        overflow-x: auto;
+        border: 1px solid #eee;
+        background: #fff;
+      }
+
+      .toolbar table {
+        width: calc(100% - 60px);
+        min-width: 900px;
+        height: 64px;
+        margin: 0 30px;
+        border-collapse: collapse;
+        table-layout: fixed;
+      }
+
+      .toolbar td {
+        padding: 0;
+        vertical-align: middle;
+        white-space: nowrap;
+      }
+
+      .toolbar .toolbar-title {
+        width: 22.5%;
+        color: #dd4b39;
+        font: 28px Arial, sans-serif;
+      }
+
+      .toolbar .refresh-cell {
+        width: 9%;
+      }
+
+      .toolbar .items-cell {
+        width: 9%;
+      }
+
+      .toolbar .mark-cell {
+        width: 14%;
+      }
+
+      .toolbar .feed-settings-cell {
+        width: 20%;
+      }
+
+      .toolbar .view-cell,
+      .toolbar .move-cell {
+        width: 8%;
+      }
+
+      .toolbar .settings-cell {
+        width: 9.5%;
+        text-align: right;
+      }
+
+      .toolbar-button {
+        box-sizing: border-box;
+        display: inline-block;
+        height: 34px;
+        padding: 0 10px;
+        border: 1px solid #d8d8d8;
+        border-radius: 2px;
+        background: #f4f4f4;
+        color: #333;
+        font: 14px Arial, sans-serif;
+        line-height: 32px;
+        text-align: center;
+        vertical-align: middle;
+        white-space: nowrap;
+        cursor: pointer;
+      }
+
+      .toolbar-button:hover {
+        background: #eee;
+      }
+
+      .toolbar-icon-button {
+        width: 44px;
+        padding: 0;
+      }
+
+      .refresh-button {
+        width: 80px;
+      }
+
+      .toolbar-button img {
+        width: 22px;
+        height: 22px;
+        opacity: .54;
+        filter: alpha(opacity=54);
+        vertical-align: middle;
+      }
+
+      .toolbar-button .dropdown-arrow {
+        position: static;
+        display: inline-block;
+        margin: 0 0 3px;
+        vertical-align: middle;
+      }
+
+      .toolbar-button-menu {
+        display: inline-block;
+        width: 12px;
+        height: 32px;
+        margin-left: 3px;
+        border-left: 1px solid #ddd;
+        line-height: 32px;
+        text-align: center;
+        vertical-align: middle;
+      }
+
+      .toolbar-has-menu {
+        padding-right: 6px;
+        padding-left: 6px;
+      }
+
+      .toolbar-button-menu .dropdown-arrow {
+        margin: 0 0 3px;
+      }
+
+      .toolbar-button.is-selected {
+        background: #e2e2e2;
+        box-shadow: inset 0 1px 2px #c8c8c8;
+      }
+
+      .toolbar-settings-button {
+        width: 80px;
+        padding: 0 6px;
+      }
+
+      .toolbar-button-group {
+        display: inline-block;
+        white-space: nowrap;
+      }
+
+      .toolbar-button-group .toolbar-button + .toolbar-button {
+        margin-left: -5px;
+      }
+
+      .workspace {
+        height: calc(100vh - 182px);
+        min-height: 320px;
+        margin: 0 -4px;
+        overflow: hidden;
+        background: #fff;
+      }
+
+      .sidebar {
+        box-sizing: border-box;
+        display: block;
+        float: left;
+        width: 290px;
+        height: 100%;
+        overflow-y: auto;
+        padding: 14px 18px 24px 36px;
+        border-right: 1px solid #d5dff2;
+        color: #222;
+        font: 14px Arial, sans-serif;
+      }
+
+      .subscribe-button {
+        box-sizing: border-box;
+        width: 109px;
+        height: 32px;
+        border: 1px solid #b73f29;
+        border-radius: 2px;
+        background: #C0442D;
+        background: -webkit-linear-gradient(180deg, rgba(192, 68, 45, 1) 0%, rgba(188, 67, 45, 1) 100%);
+        background: -moz-linear-gradient(180deg, rgba(192, 68, 45, 1) 0%, rgba(188, 67, 45, 1) 100%);
+        background: linear-gradient(180deg, rgba(192, 68, 45, 1) 0%, rgba(188, 67, 45, 1) 100%);
+        filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#C0442D", endColorstr="#BC432D", GradientType=0);
+        color: #fff;
+        font: bold 13px Arial, sans-serif;
+        cursor: pointer;
+      }
+
+      .subscribe-button:hover {
+        background: #b73f29;
+      }
+
+      .sidebar-link {
+        display: block;
+        color: #111;
+        font: 16px/22px Arial, sans-serif;
+        text-decoration: none;
+      }
+
+      .sidebar-home {
+        margin: 17px 0 14px;
+      }
+
+      .sidebar-tree-link {
+        margin-left: -11px;
+      }
+
+      .sidebar-arrow {
+        display: inline-block;
+        width: 0;
+        height: 0;
+        margin: 0 7px 1px 0;
+        border-top: 5px solid transparent;
+        border-bottom: 5px solid transparent;
+        border-left: 5px solid #444;
+        vertical-align: middle;
+      }
+
+      .sidebar-section-title {
+        position: relative;
+        margin: 23px 0 6px;
+        color: #222;
+        font: bold 16px/22px Arial, sans-serif;
+      }
+
+      .sidebar-section-title .sidebar-arrow {
+        margin-left: -12px;
+        margin-right: 2px;
+        border-top: 5px solid #444;
+        border-right: 5px solid transparent;
+        border-left: 5px solid transparent;
+        border-bottom: 0;
+      }
+
+      .sidebar-recommendation {
+        display: block;
+        height: 30px;
+        padding-left: 10px;
+        color: #333;
+        font: 16px/30px Arial, sans-serif;
+        text-decoration: none;
+        white-space: nowrap;
+      }
+
+      .sidebar-recommendation img {
+        width: 20px;
+        height: 20px;
+        margin-right: 4px;
+        vertical-align: middle;
+      }
+
+      .sidebar-all-recommendations {
+        display: block;
+        margin-top: 2px;
+        color: #333;
+        font: 13px/20px Arial, sans-serif;
+        text-decoration: none;
+      }
+
+      .sidebar-divider {
+        height: 1px;
+        margin: 23px 0 22px;
+        border: 0;
+        border-top: 1px solid #ddd;
+      }
+
+      .sidebar-subscriptions {
+        margin: 0;
+      }
+
+      .sidebar-subscriptions .sidebar-section-title {
+        margin-top: 0;
+      }
+
+      .sidebar-subscriptions ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .main {
+        display: block;
+        height: 100%;
+        margin-left: 290px;
+      }
+
       @media (max-width: 720px) {
         .header {
           position: relative;
@@ -161,6 +435,23 @@
         .search-field {
           width: calc(100% - 74px);
         }
+
+        .toolbar table {
+          width: 900px;
+        }
+
+        .workspace {
+          height: calc(100vh - 206px);
+        }
+
+        .sidebar {
+          width: 290px;
+          max-width: 100%;
+        }
+
+        .main {
+          margin-left: 0;
+        }
       }
     </style>
 </head>
@@ -190,10 +481,83 @@
       </button>
     </form>
     <div class="account"><a href="">
-      <span>test@pmail.com</span>
+      <span>example@pmail.com</span>
       <span class="dropdown-arrow"></span>
     </a></div>
   </div>
+  <div class="toolbar" role="toolbar">
+    <table>
+      <tr>
+        <td class="toolbar-title">RSSess</td>
+        <td class="refresh-cell">
+          <button class="toolbar-button refresh-button" type="button">
+            <img src="https://www.gstatic.com/images/icons/material/system/1x/refresh_black_24dp.png" alt="">
+          </button>
+        </td>
+        <td class="items-cell">
+          <button class="toolbar-button toolbar-has-menu" type="button">All items<span class="toolbar-button-menu"><span class="dropdown-arrow"></span></span></button>
+        </td>
+        <td class="mark-cell">
+          <button class="toolbar-button toolbar-has-menu" type="button">Mark all as read<span class="toolbar-button-menu"><span class="dropdown-arrow"></span></span></button>
+        </td>
+        <td class="feed-settings-cell">
+          <button class="toolbar-button toolbar-has-menu" type="button">Feed settings...<span class="toolbar-button-menu"><span class="dropdown-arrow"></span></span></button>
+        </td>
+        <td class="view-cell">
+          <span class="toolbar-button-group">
+            <button class="toolbar-button toolbar-icon-button is-selected" type="button">
+              <img src="https://www.gstatic.com/images/icons/material/system/1x/view_list_black_24dp.png" alt="">
+            </button>
+            <button class="toolbar-button toolbar-icon-button" type="button">
+              <img src="https://www.gstatic.com/images/icons/material/system/1x/view_headline_black_24dp.png" alt="">
+            </button>
+          </span>
+        </td>
+        <td class="move-cell">
+          <span class="toolbar-button-group">
+            <button class="toolbar-button toolbar-icon-button" type="button">
+              <img src="https://www.gstatic.com/images/icons/material/system/1x/keyboard_arrow_up_black_24dp.png" alt="">
+            </button>
+            <button class="toolbar-button toolbar-icon-button" type="button">
+              <img src="https://www.gstatic.com/images/icons/material/system/1x/keyboard_arrow_down_black_24dp.png" alt="">
+            </button>
+          </span>
+        </td>
+        <td class="settings-cell">
+          <button class="toolbar-button toolbar-settings-button" type="button">
+            <img src="https://www.gstatic.com/images/icons/material/system/1x/settings_black_24dp.png" alt="">
+            <span class="toolbar-button-menu"><span class="dropdown-arrow"></span></span>
+          </button>
+        </td>
+      </tr>
+    </table>
+  </div>
+  <div class="workspace">
+    <aside class="sidebar">
+      <button class="subscribe-button" type="button" title="Subscribe to a new RSS feed!">SUBSCRIBE</button>
+      <a class="sidebar-link sidebar-home" href="">Home</a>
+      <!-- <a class="sidebar-link sidebar-tree-link" href=""><span class="sidebar-arrow"></span>All items</a>     i honestly dont know whats in here. -->
+
+      <section>
+        <h2 class="sidebar-section-title" id="explore-heading"><span class="sidebar-arrow"></span>Explore</h2>
+        <a class="sidebar-recommendation" href="">
+          <img src="rss.png" alt="">Recommended items
+        </a>
+        <a class="sidebar-recommendation" href="">
+          <img src="folders.png" alt="">Recommended sources
+        </a>
+        <a class="sidebar-all-recommendations" href="">View all recommendations &raquo;</a>
+      </section>
+
+      <hr class="sidebar-divider">
+      <section class="sidebar-subscriptions">
+        <h2 class="sidebar-section-title" id="subscriptions-heading"><span class="sidebar-arrow"></span>Subscriptions</h2>
+        <ul><img src="defaulticon.png"> TEST</ul><ul><img src="defaulticon.png"> hi</ul>
+      </section>
+    </aside>
+    <main class="main"></main>
+  </div>
 </div>
+
 </body>
 </html>
