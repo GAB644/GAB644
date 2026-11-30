@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>videoplayer embedded - TESTING</title>
+    <style>
+        body {
+            background-color: #000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            image-rendering: crisp-edges;
+        }
+
+        .play {
+            border: none;
+            background-color: transparent;
+            background-image: url('buttonplay.png');
+            background-repeat: no-repeat;
+            background-size: fit;
+            width: 60px;
+            height: 23px;
+        }
+        .play:hover {
+            background-image: url('buttonplay-hover.png');
+            cursor: pointer;
+        }
+        .play:active {
+            background-image: url('buttonplay-click.png');
+        }
+
+        .pause {
+            border: none;
+            background-color: transparent;
+            background-image: url('buttonpause.png');
+            background-repeat: no-repeat;
+            background-size: fit;
+            width: 60px;
+            height: 23px;
+        }
+        .pause:hover {
+            background-image: url('buttonpause-hover.png');
+            cursor: pointer;
+        }
+        .pause:active {
+            background-image: url('buttonpause-click.png');
+        }
+
+        .fullscreen {
+            border: none;
+            background-color: transparent;
+            background-image: url('buttonfullscreen.png');
+            background-repeat: no-repeat;
+            background-size: fit;
+            width: 32px;
+            height: 23px;
+        }
+        .fullscreen:hover {
+            background-image: url('buttonfullscreen-hover.png');
+            cursor: pointer;
+        }
+        .fullscreen:active {
+            background-image: url('buttonfullscreen-click.png');
+        }
+
+        .unfullscreen {
+            border: none;
+            background-color: transparent;
+            background-image: url('buttonunfullscreen.png');
+            background-repeat: no-repeat;
+            background-size: fit;
+            width: 32px;
+            height: 23px;
+        }
+        .unfullscreen:hover {
+            background-image: url('buttonunfullscreen-hover.png');
+            cursor: pointer;
+        }
+        .unfullscreen:active {
+            background-image: url('buttonunfullscreen-click.png');
+        }
+
+        .embed {
+            border: none;
+            background-color: transparent;
+            background-image: url('buttonlogo.png');
+            background-repeat: no-repeat;
+            background-size: fit;
+            width: 70px;
+            height: 23px;
+        }
+        .embed:hover {
+            background-image: url('buttonlogo-hover.png');
+            cursor: pointer;
+        }
+        .embed:active {
+            background-image: url('buttonlogo-click.png');
+        }
+    </style>
+</head>
+<body>
+    <button title="Play" class="play"></button>
+    <button title="Pause" class="pause"></button>
+    <img src="videoslider-start.png">
+    <img src="videoscrubber.png">
+    <img src="videoslider.png">
+    <!-- forogt hpow to make video palyer :( -->
+    <img src="videoslider-end.png">
+    <button title="Fullscreen" class="fullscreen"></button>
+    <button title="Exit Fullscreen" class="unfullscreen"></button>
+    <button title="Goog Video" class="embed"></button>
+</body>
+</html>
