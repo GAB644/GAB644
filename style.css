@@ -13,6 +13,12 @@ a:hover {
     color: #ae7eec;
 }
 
+/*
+.flashzone {
+    background: rgba(0,0,0,0.5) !important;
+    background-color: rgba(0,0,0,0.5);
+} */
+
 center object, .flashzone {
     display: block;
     width: 100%;
