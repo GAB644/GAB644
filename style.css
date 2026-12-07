@@ -14,6 +14,7 @@ a:hover {
 }
 
 center object, .flashzone {
+    background: rgba(0,0,0,0.5) !important;
     display: block;
     width: 100%;
     max-width: 510px;
