@@ -1,17 +1,17 @@
 {
- "key": "f339a94f",
+ "key": "31033e3d",
  "stars": 0,
- "contributions": 373,
+ "contributions": 377,
  "repos": 8,
  "followers": 5,
  "languages": [
   [
    "HTML",
-   589123
+   597390
   ],
   [
    "CSS",
-   60908
+   62982
   ],
   [
    "JavaScript",
@@ -108,11 +108,15 @@
     "today": false
    },
    {
-    "c": 10,
+    "c": 14,
     "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
     "today": true
    },
-   null,
    null,
    null,
    null,
