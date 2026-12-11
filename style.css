@@ -82,11 +82,13 @@ a:hover {
 .panel {
     height: auto;
     min-height: 194px;
-    border: 2px solid #b8b8bd;
+    border: 2px solid transparent;
     border-radius: 10px;
     background-color: #f2f2f2;
     color:#000;
-    background-image: url('images/bg2.png');
+    background-image: url('images/bg2.png'), linear-gradient(180deg, #afafaf 0%, #e5e5e5 50%, #afafaf 100%);
+    background-origin: padding-box, border-box;
+    background-clip: padding-box, border-box;
     padding-bottom: 12px;
 }
 
