@@ -1,17 +1,17 @@
 {
- "key": "88f781e",
+ "key": "cd4ccf0b",
  "stars": 0,
- "contributions": 377,
+ "contributions": 382,
  "repos": 8,
  "followers": 5,
  "languages": [
   [
    "HTML",
-   597390
+   362207
   ],
   [
    "CSS",
-   62982
+   39655
   ],
   [
    "JavaScript",
@@ -118,17 +118,25 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 9,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
     "today": true
    },
-   null,
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 2,
   "longest": 9
  },
  "pins": [],
