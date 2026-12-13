@@ -1,13 +1,13 @@
 {
- "key": "cc2efea5",
+ "key": "d975e65a",
  "stars": 0,
- "contributions": 387,
+ "contributions": 392,
  "repos": 8,
  "followers": 5,
  "languages": [
   [
    "HTML",
-   364116
+   365411
   ],
   [
    "CSS",
@@ -27,43 +27,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 0,
-    "day": 22,
-    "today": false
-   },
-   {
-    "c": 1,
-    "day": 23,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 24,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 25,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 26,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 27,
-    "today": false
-   },
-   {
-    "c": 6,
-    "day": 28,
-    "today": false
-   }
-  ],
   [
    {
     "c": 5,
@@ -133,14 +96,27 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 5,
     "day": 12,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
-  "current": 3,
+  "current": 4,
   "longest": 9
  },
  "pins": [],
