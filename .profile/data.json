@@ -1,5 +1,5 @@
 {
- "key": "6f63536e",
+ "key": "2e9f96f7",
  "stars": 0,
  "contributions": 412,
  "repos": 8,
@@ -7,7 +7,7 @@
  "languages": [
   [
    "HTML",
-   601694
+   602091
   ],
   [
    "CSS",
@@ -120,9 +120,13 @@
    {
     "c": 6,
     "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
     "today": true
    },
-   null,
    null,
    null
   ]
