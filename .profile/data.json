@@ -1,13 +1,13 @@
 {
- "key": "88a0c32e",
+ "key": "42a254ca",
  "stars": 0,
- "contributions": 414,
+ "contributions": 419,
  "repos": 8,
  "followers": 5,
  "languages": [
   [
    "HTML",
-   599380
+   600111
   ],
   [
    "CSS",
@@ -123,16 +123,24 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 7,
     "day": 24,
-    "today": true
+    "today": false
    },
-   null,
-   null
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": true
+   }
   ]
  ],
  "streak": {
-  "current": 8,
+  "current": 0,
   "longest": 9
  },
  "pins": [],
