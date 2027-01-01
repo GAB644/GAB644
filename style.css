@@ -15,12 +15,6 @@ a:hover {
     color: #ae7eec;
 }
 
-/*
-.flashzone {
-    background: rgba(0,0,0,0.5) !important;
-    background-color: rgba(0,0,0,0.5);
-} */
-
 .flashzone {
     display: block;
     width: 100%;
@@ -95,29 +89,24 @@ a:hover {
 .menu-header {
     padding-left: 12px;
 }
-
 .menu-header h1 {
     display: inline;
     margin-right: 12px;
     vertical-align: middle;
 }
-
 .menu-header input {
     vertical-align: middle;
 }
-
 .menu {
     width: 100%;
     height: 100%;
     table-layout: fixed;
     text-align: center;
 }
-
 .menu td {
     padding: 20px 0 0;
     vertical-align: top;
 }
-
 .menu a {
     display: block;
     color: #000;
@@ -127,7 +116,6 @@ a:hover {
     text-decoration: none;
     white-space: nowrap;
 }
-
 .menu img {
     display: block;
     margin: 0 auto;
